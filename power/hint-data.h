@@ -1,5 +1,5 @@
 /*
- * Copyright (c) 2012, The Linux Foundation. All rights reserved.
+ * Copyright (c) 2012, 2013, 2015, 2017, The Linux Foundation. All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
  * modification, are permitted provided that the following conditions are
@@ -33,6 +33,9 @@
 #define DISPLAY_STATE_HINT_ID           (0x0C00)
 #define DISPLAY_STATE_HINT_ID_2         (0x0D00)
 #define CAM_PREVIEW_HINT_ID             (0x0E00)
+#define SUSTAINED_PERF_HINT_ID          (0x0F00)
+#define VR_MODE_HINT_ID                 (0x1000)
+#define VR_MODE_SUSTAINED_PERF_HINT_ID  (0x1001)
 
 struct hint_data {
     unsigned long hint_id; /* This is our key. */
