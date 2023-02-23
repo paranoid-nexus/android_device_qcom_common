@@ -14,7 +14,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifneq (,$(filter wlan, $(TARGET_COMMON_QTI_COMPONENTS)))
+ifeq ($(TARGET_WLAN_COMPONENT_VARIANT),wlan)
 
 include $(CLEAR_VARS)
 
