@@ -22,15 +22,6 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace(r'writepid\s+/dev/cpuset/foreground/tasks', 'task_profiles ProcessCapacityHigh HighPerformance'),
 }
 
-lib_fixups: lib_fixups_user_type = {
-    **lib_fixups,
-    (
-        'vendor.qti.hardware.perf@2.0',
-        'vendor.qti.hardware.perf@2.1',
-        'vendor.qti.hardware.perf@2.2',
-    ): lib_fixup_vendor_suffix,
-}
-
 module = ExtractUtilsQTIModule(
     'media/5.4',
     QTIComponentType.VENDOR,
