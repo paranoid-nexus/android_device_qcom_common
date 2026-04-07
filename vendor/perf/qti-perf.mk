@@ -26,6 +26,10 @@ PRODUCT_COPY_FILES += \
     $(QCOM_COMMON_PATH)/vendor/perf/poweropt-service-disable.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/poweropt-service-disable.rc
 endif
 
+# Packages
+PRODUCT_PACKAGES += \
+    android.hardware.power-service-qti
+
 # Only copy task_profiles.json for 5.4 targets.
 ifeq ($(TARGET_KERNEL_VERSION),5.4)
 PRODUCT_COPY_FILES += \
