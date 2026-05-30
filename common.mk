@@ -17,7 +17,7 @@ ifeq ($(call is-board-platform-in-list,$(UM_PLATFORMS)),true)
 ifeq ($(TARGET_FWK_SUPPORTS_FULL_VALUEADDS),true)
 # Compatibility matrix
 DEVICE_MATRIX_FILE += \
-    device/qcom/vendor-common/compatibility_matrix.xml
+    hardware/qcom-caf/common/compatibility_matrix.xml
 
 DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += \
     vendor/qcom/opensource/core-utils/vendor_framework_compatibility_matrix.xml
