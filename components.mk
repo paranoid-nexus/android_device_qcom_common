@@ -36,20 +36,7 @@ TARGET_EXCLUDE_QTI_PREBUILT_TELEPHONY := true
 endif
 
 ifneq (,$(filter adreno, $(TARGET_COMMON_QTI_COMPONENTS)))
-  ifeq ($(call is-board-platform-in-list,$(UM_6_1_FAMILY)),true)
-    TARGET_ADRENO_COMPONENT_VARIANT ?= adreno-u
-  else ifeq ($(call is-board-platform-in-list,$(UM_5_15_FAMILY)),true)
-    TARGET_ADRENO_COMPONENT_VARIANT ?= adreno-t
-  else ifeq ($(call is-board-platform-in-list,$(UM_5_10_FAMILY)),true)
-    TARGET_ADRENO_COMPONENT_VARIANT ?= adreno-s
-  else ifeq ($(call is-board-platform-in-list,$(UM_4_14_FAMILY) $(UM_4_19_FAMILY) $(UM_5_4_FAMILY)),true)
-    TARGET_ADRENO_COMPONENT_VARIANT ?= adreno-r
-  else ifeq ($(call is-board-platform-in-list,$(UM_3_18_FAMILY) $(UM_4_4_FAMILY) msm8953),true)
-    TARGET_ADRENO_COMPONENT_VARIANT ?= adreno-5xx
-  else
-    $(error "Adreno component is enabled, but there is not a variant available for your platform.")
-  endif
-  include $(QCOM_COMMON_PATH)/vendor/$(TARGET_ADRENO_COMPONENT_VARIANT)/qti-$(TARGET_ADRENO_COMPONENT_VARIANT).mk
+  include $(QCOM_COMMON_PATH)/vendor/adreno/qti-adreno.mk
 endif
 
 ifneq (,$(filter alarm, $(TARGET_COMMON_QTI_COMPONENTS)))

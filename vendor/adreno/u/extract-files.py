@@ -1,4 +1,4 @@
-#!/usr/bin/env -S PYTHONPATH=../../:../../../../../tools/extract-utils python3
+#!/usr/bin/env -S PYTHONPATH=../../../:../../../../../../tools/extract-utils python3
 #
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-FileCopyrightText: Paranoid Android
@@ -12,17 +12,18 @@ from extract_utils_qti.fixups_lib import lib_fixup_vendor_suffix
 from extract_utils_qti.module import ExtractUtilsQTIModule, QTIComponentType
 
 namespace_imports = [
-    'hardware/qcom-caf/sm8550',
+    'hardware/qcom-caf/sm8650',
+    'vendor/qcom/common/vendor/perf',
     'vendor/qcom/opensource/display',
 ]
 
 lib_fixups: lib_fixups_user_type = {
     **lib_fixups,
-    'vendor.qti.qspmhal@1.0': lib_fixup_vendor_suffix,
+    'vendor.qti.qspmhal-V1-ndk': lib_fixup_vendor_suffix,
 }
 
 module = ExtractUtilsQTIModule(
-    'adreno-t',
+    'adreno/u',
     QTIComponentType.VENDOR,
     namespace_imports=namespace_imports,
     lib_fixups=lib_fixups,
