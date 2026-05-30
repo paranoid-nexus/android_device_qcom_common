@@ -1,4 +1,4 @@
-#!/usr/bin/env -S PYTHONPATH=../../:../../../../../tools/extract-utils python3
+#!/usr/bin/env -S PYTHONPATH=../../../:../../../../../../tools/extract-utils python3
 #
 # SPDX-FileCopyrightText: The LineageOS Project
 # SPDX-FileCopyrightText: Paranoid Android
@@ -12,7 +12,7 @@ from extract_utils_qti.fixups_lib import lib_fixup_vendor_suffix
 from extract_utils_qti.module import ExtractUtilsQTIModule, QTIComponentType
 
 namespace_imports = [
-    'hardware/qcom-caf/sm8350',
+    'hardware/qcom-caf/sm8450',
     'vendor/qcom/opensource/display',
 ]
 
@@ -22,7 +22,7 @@ lib_fixups: lib_fixups_user_type = {
 }
 
 module = ExtractUtilsQTIModule(
-    'adreno-r',
+    'adreno/s',
     QTIComponentType.VENDOR,
     namespace_imports=namespace_imports,
     lib_fixups=lib_fixups,
