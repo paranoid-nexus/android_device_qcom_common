@@ -10,5 +10,7 @@ include vendor/qcom/opensource/commonsys-intf/display/config/display-product-sys
 include vendor/qcom/opensource/commonsys/display/config/display-product-commonsys.mk
 endif
 
+ifneq ($(TARGET_EXCLUDE_QTI_PREBUILT_DISPLAY),true)
 # Get non-open-source specific aspects.
 $(call inherit-product-if-exists, vendor/qcom/common/system/display/display-vendor.mk)
+endif
